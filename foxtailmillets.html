@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Millets & Oats Breakfast Cookies</title>
+
+  <!-- Open Graph Meta Tags for Facebook Sharing -->
+  <meta property="og:title" content="Foxtail Millet - Complete Farm to Table Traceability" />
+  <meta property="og:description"
+    content="Discover the complete journey of your foxtail millet from seed to fork! Meet your farmer, track crop journey, and see real-time transparency." />
+  <meta property="og:image"
+    content="https://cdn.shopify.com/s/files/1/0892/8352/6978/files/20250625_105751.jpg?v=1750830150&width=1200" />
+  <meta property="og:url" content="https://purfermeproject.com" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Purferme Project" />
+
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Foxtail Millet - Complete Farm to Table Traceability" />
+  <meta name="twitter:description"
+    content="Discover the complete journey of your foxtail millet from seed to fork! Meet your farmer, track crop journey, and see real-time transparency." />
+  <meta name="twitter:image"
+    content="https://cdn.shopify.com/s/files/1/0892/8352/6978/files/20250625_105751.jpg?v=1750830150&width=1200" />
+
+  <link rel="icon" type="image/x-icon"
+    href="https://cdn.shopify.com/s/files/1/0892/8352/6978/files/favicon.ico?v=1753337870" />
+  <link rel="stylesheet" href="style.css" />
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+</head>
+
+<body>
+  <div class="hero-section">
+    <header id="sticky-header">
+      <div class="badge">
+        <span>Seed to Fork Traceability</span>
+      </div>
+    </header>
+    <main>
+      <div class="video-container">
+        <video
+          src="video.mp4"
+          controls autoplay muted loop playsinline class="hero-video">
+          Your browser does not support the video tag.
+        </video>
+      </div>
+      <div class="action-buttons">
+        <button class="action-btn know-more-btn" onclick="scrollToFarmer()">
+          <span class="btn-icon">&#128100;</span>
+          <span class="btn-text">Know More</span>
+        </button>
+        <button class="action-btn share-btn" onclick="showShareOptions()">
+          <span class="btn-icon">&#128156;</span>
+          <span class="btn-text">Share</span>
+        </button>
+      </div>
+      <div id="shareModal" class="share-modal">
+        <div class="share-modal-content">
+          <div class="share-modal-header">
+            <h3>Share This Product</h3>
+            <button class="close-modal" onclick="hideShareOptions()">&times;</button>
+          </div>
+          <div class="share-preview" style="margin-bottom: 16px; text-align: center;">
+            <video src="https://cdn.shopify.com/videos/c/o/v/09d9624ffa834b6fbb9f9a3ff095dc88.mp4" controls
+              style="max-width: 100%; max-height: 200px; border-radius: 8px;"></video>
+          </div>
+          <textarea id="shareContent"
+            style="width: 100%; min-height: 80px; margin-bottom: 16px; border-radius: 6px; border: 1px solid #ccc; padding: 8px; font-size: 1rem;">Just discovered this amazing foxtail millet product! 🌾
+
+I can actually see the complete journey of my food from farm to table! It's incredible - I can:
+• Meet the actual farmer who grew my food
+• See real photos of the crop growing process
+• Check where all the ingredients come from
+• Track the shipment in real-time
+• Know exactly what I'm eating
+
+This is how food transparency should be! No more wondering where my food comes from.
+
+Check it out: https://purfermeproject.com
+
+#Thankyourfarmer #purfermeproject #FoodTransparency #KnowYourFood</textarea>
+          <div class="share-options">
+            <button class="share-option" onclick="shareToFacebook()">
+              <span class="share-icon">&#128187;</span>
+              <span>Facebook</span>
+            </button>
+            <button class="share-option" onclick="shareToWhatsApp()">
+              <span class="share-icon">📱</span>
+              <span>WhatsApp</span>
+            </button>
+            <button class="share-option" onclick="shareToFacebookStory()">
+              <span class="share-icon">📖</span>
+              <span>Facebook Story</span>
+            </button>
+            <button class="share-option" onclick="shareToInstagramStory()">
+              <span class="share-icon">📷</span>
+              <span>Instagram Story</span>
+            </button>
+            <button class="share-option" onclick="shareToWhatsAppStory()">
+              <span class="share-icon">📱</span>
+              <span>WhatsApp Story</span>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Removed Cookies and HealthBars, banner image, subtitle, and info-cards section as requested -->
+      <!-- The next section starts here: -->
+  </div>
+  <!-- Meet Your Farmer Section Hidden -->
+  <!--
+  <div class="collapsible-section">
+    <button class="collapsible-header" aria-expanded="false" aria-controls="farmer-content">
+      <span class="header-text">Meet Your Farmer</span>
+      <span class="chevron">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </button>
+    <div class="collapsible-content">
+      <section class="farmer-section">
+
+        <div class="farmer-content">
+          <div class="farmer-details">
+            <h2>S. Ramana</h2>
+            <div class="farmer-id-badge"></div>
+            <div class="farmer-info-grid">
+
+              <div class="info-item">
+                <div class="info-label">
+                  <span class="icon">&#128205;</span>
+                  <span>Location</span>
+                </div>
+                <div class="info-value">
+                  Srikakulam, Andhra Pradesh (AP) - 532005
+                </div>
+              </div>
+
+
+
+              <div class="info-item">
+                <div class="info-label">
+                  <span class="icon">&#128197;</span>
+                  <span>Joined Program</span>
+                </div>
+                <div class="info-value">2025-01-22</div>
+              </div>
+
+            </div>
+          </div>
+          <div class="farmer-about">
+            <h3>About This Partnership</h3>
+            <p>
+              S. Ramana is a dedicated farmer who has been part of our
+              sustainable agriculture program since 2025-01-22. Based in
+              Srikakulam, they employ eco-friendly farming practices to ensure
+              the highest quality produce while maintaining environmental
+              sustainability.
+            </p>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  <!-- Farm Details Section Hidden
+  <div class="collapsible-section">
+    ... (Farm Details Content) ...
+  </div>
+  -->
+  <!-- Seed Information Section Hidden
+  <div class="collapsible-section">
+    ... (Seed Information Content) ...
+  </div>
+  -->
+  <!-- Meet Your Farmer Section Hidden
+  <div class="collapsible-section">
+    <button class="collapsible-header" aria-expanded="false" aria-controls="farmer-content">
+      <span class="header-text">Meet Your Farmer</span>
+      <span class="chevron">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+          stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="6 9 12 15 18 9"></polyline>
+        </svg>
+      </span>
+    </button>
+    <div class="collapsible-content">
+      <section class="farmer-section">
+        <div class="farmer-content">
+          <img src="https://traceability-purferme-project.s3.ap-south-1.amazonaws.com/images/farmer-img.png"
+            alt="Farmer Profile" class="farmer-image" />
+          <div class="farmer-details">
+            <h2>K. Janaki Ramulu</h2>
+            <p class="origin">Village: Srikakulam (AP)</p>
+            <div class="farmer-bio">
+              "Experience the pure goodness of our foxtail millets, nurtured with traditional care on our family farms
+              in Srikakulam. Every grain tells a story of sustainability and health."
+            </div>
+            <div class="trust-icons">
+              <div class="trust-icon">
+                <span class="icon">🏆</span>
+                <span>Certified Organic</span>
+              </div>
+              <div class="trust-icon">
+                <span class="icon">🤝</span>
+                <span>Direct Sourcing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+  -->
+
+  <!-- Crop Journey Section Hidden
+  <div class="collapsible-section">
+    ... (Crop Journey Content) ...
+  </div>
+  -->
+
+  <!-- Shipment & Logistics Section Hidden
+  <div class="collapsible-section">
+    ... (Shipment & Logistics Content) ...
+  </div>
+  -->
+
+  <!-- Products Section Hidden
+  <div class="products-section">
+    ... (Products Content) ...
+  </div>
+  -->
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script>
+    new Swiper('.product-swiper', {
+      slidesPerView: 1.2,
+      spaceBetween: 24,
+      navigation: {
+        nextEl: '.swiper-button-next',
+        prevEl: '.swiper-button-prev',
+      },
+      breakpoints: {
+        700: {
+          slidesPerView: 2.2,
+        },
+        1100: {
+          slidesPerView: 3,
+        }
+      }
+    });
+  </script>
+  <!-- COA Modal -->
+  <div id="coaModal" class="coa-modal">
+    <div class="coa-modal-content">
+      <span class="coa-close">&times;</span>
+      <p>Certificate of Analysis (COA) is not available for this ingredient yet.</p>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
